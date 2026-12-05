@@ -1,4 +1,4 @@
-PROJECT_NAME     = "bayan"
+PROJECT_NAME     = "async"
 OUTPUT_DIRECTORY = docs
 EXTRACT_ALL      = YES
 HAVE_DOT         = YES
@@ -7,5 +7,5 @@ GENERATE_LATEX   = NO
 QUIET            = YES
 INPUT            = ./
 RECURSIVE        = YES
-EXCLUDE_PATTERNS = */_deps/*, */CMakeFiles/*, */_CPack_Packages/*, */Testing/*, */docs/*, */test_*/*
+EXCLUDE_PATTERNS = */_build/*, */_deps/*, */CMakeFiles/*, */_CPack_Packages/*, */Testing/*, */docs/*, */test_*/*
 WARN_IF_UNDOCUMENTED = NO
