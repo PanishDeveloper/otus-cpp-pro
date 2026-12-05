@@ -1,6 +1,13 @@
 var files_dup =
 [
-    [ "include", "dir_d44c64559bbebec7f509842c48db8b23.html", "dir_d44c64559bbebec7f509842c48db8b23" ],
-    [ "src", "dir_68267d1309a1af8e8297ef4c3efbcdba.html", "dir_68267d1309a1af8e8297ef4c3efbcdba" ],
-    [ "tests", "dir_59425e443f801f1f2fd8bbe4959a3ccf.html", "dir_59425e443f801f1f2fd8bbe4959a3ccf" ]
+    [ "async.cpp", "async_8cpp.html", "async_8cpp" ],
+    [ "async.h", "async_8h.html", "async_8h" ],
+    [ "async_context.hpp", "async__context_8hpp.html", "async__context_8hpp" ],
+    [ "block.hpp", "block_8hpp.html", "block_8hpp" ],
+    [ "block_sink.hpp", "block__sink_8hpp.html", "block__sink_8hpp" ],
+    [ "bulk_processor.hpp", "bulk__processor_8hpp.html", "bulk__processor_8hpp" ],
+    [ "clock.hpp", "clock_8hpp.html", "clock_8hpp" ],
+    [ "main.cpp", "main_8cpp.html", "main_8cpp" ],
+    [ "safe_queue.hpp", "safe__queue_8hpp.html", "safe__queue_8hpp" ],
+    [ "test_async.cpp", "test__async_8cpp.html", "test__async_8cpp" ]
 ];

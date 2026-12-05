@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['main_2ecpp_0',['main.cpp',['../main_8cpp.html',1,'']]]
+  ['safe_5fqueue_2ehpp_0',['safe_queue.hpp',['../safe__queue_8hpp.html',1,'']]]
 ];

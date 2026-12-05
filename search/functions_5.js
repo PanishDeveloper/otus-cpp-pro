@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['isblockhashed_0',['isBlockHashed',['../classFileInfo.html#a77555f57c9db39aac8058d877c4825d0',1,'FileInfo']]]
+  ['failures_0',['failures',['../classbulk_1_1BulkProcessor.html#a3c982f4ee086fb9a57ce6d96574ea037',1,'bulk::BulkProcessor']]],
+  ['finish_1',['finish',['../classbulk_1_1BulkProcessor.html#a26f81bc178a7c003555931626ba82297',1,'bulk::BulkProcessor']]]
 ];

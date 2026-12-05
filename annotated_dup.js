@@ -1,11 +1,13 @@
 var annotated_dup =
 [
-    [ "Crc32Hasher", "classCrc32Hasher.html", "classCrc32Hasher" ],
-    [ "DuplicateFinder", "classDuplicateFinder.html", null ],
-    [ "FileComparator", "classFileComparator.html", null ],
-    [ "FileInfo", "classFileInfo.html", "classFileInfo" ],
-    [ "IHasher", "classIHasher.html", "classIHasher" ],
-    [ "Md5Hasher", "classMd5Hasher.html", "classMd5Hasher" ],
-    [ "Scanner", "classScanner.html", "classScanner" ],
-    [ "ScanOptions", "structScanOptions.html", "structScanOptions" ]
+    [ "bulk", "namespacebulk.html", [
+      [ "Block", "classbulk_1_1Block.html", "classbulk_1_1Block" ],
+      [ "BlockSink", "classbulk_1_1BlockSink.html", "classbulk_1_1BlockSink" ],
+      [ "BulkProcessor", "classbulk_1_1BulkProcessor.html", "classbulk_1_1BulkProcessor" ],
+      [ "Clock", "classbulk_1_1Clock.html", "classbulk_1_1Clock" ],
+      [ "SystemClock", "classbulk_1_1SystemClock.html", "classbulk_1_1SystemClock" ]
+    ] ],
+    [ "AsyncContext", "classAsyncContext.html", "classAsyncContext" ],
+    [ "AsyncTest", "classAsyncTest.html", "classAsyncTest" ],
+    [ "SafeQueue", "classSafeQueue.html", "classSafeQueue" ]
 ];
