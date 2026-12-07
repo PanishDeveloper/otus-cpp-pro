@@ -86,6 +86,9 @@ void AsyncContext::file_worker(int worker_id)
 
 void AsyncContext::receive(const char* data, size_t size)
 {
+    std::lock_guard<std::mutex> lock(m_receive_mutex);
+    if (m_disconnected) return;
+
     m_buffer.append(data, size);
     size_t start = 0;
     size_t pos = m_buffer.find('\n', start);
@@ -109,6 +112,10 @@ void AsyncContext::receive(const char* data, size_t size)
 
 void AsyncContext::disconnect()
 {
+    std::lock_guard<std::mutex> lock(m_receive_mutex);
+    if (m_disconnected) return;
+    m_disconnected = true;
+
     if (!m_buffer.empty())
     {
         m_processor.addLine(m_buffer);
@@ -127,7 +134,10 @@ void AsyncContext::disconnect()
         m_file_thread2.join();
 }
 
-AsyncContext::~AsyncContext() = default;
+AsyncContext::~AsyncContext()
+{
+    disconnect();
+}
 
 extern "C" {
 
@@ -159,7 +169,6 @@ void disconnect(void* ctx)
 {
     if (!ctx) return;
     auto* context = static_cast<AsyncContext*>(ctx);
-    context->disconnect();
     delete context;
 }
 }
