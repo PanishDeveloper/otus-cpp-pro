@@ -8,6 +8,8 @@ var files_dup =
     [ "bulk_processor.hpp", "bulk__processor_8hpp.html", "bulk__processor_8hpp" ],
     [ "clock.hpp", "clock_8hpp.html", "clock_8hpp" ],
     [ "main.cpp", "main_8cpp.html", "main_8cpp" ],
+    [ "output_pipeline.cpp", "output__pipeline_8cpp.html", "output__pipeline_8cpp" ],
+    [ "output_pipeline.hpp", "output__pipeline_8hpp.html", "output__pipeline_8hpp" ],
     [ "safe_queue.hpp", "safe__queue_8hpp.html", "safe__queue_8hpp" ],
     [ "test_async.cpp", "test__async_8cpp.html", "test__async_8cpp" ]
 ];

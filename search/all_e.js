@@ -1,6 +1,13 @@
 var searchData=
 [
-  ['teardown_0',['TearDown',['../classAsyncTest.html#a8df17927fcb0031b69b6a2ddc7f68886',1,'AsyncTest']]],
-  ['test_5fasync_2ecpp_1',['test_async.cpp',['../test__async_8cpp.html',1,'']]],
-  ['test_5ff_2',['TEST_F',['../test__async_8cpp.html#a7cd62da6b6622f56d39f9d7379f3aaa9',1,'TEST_F(AsyncTest, StaticBlock):&#160;test_async.cpp'],['../test__async_8cpp.html#ae5fdbaed39d9c133c5ba1afe4125eb92',1,'TEST_F(AsyncTest, DynamicBlock):&#160;test_async.cpp'],['../test__async_8cpp.html#ac58ada79c72f9ee24d5a271767b4595b',1,'TEST_F(AsyncTest, ChunkedReceive):&#160;test_async.cpp'],['../test__async_8cpp.html#a3488b6c4b553f2441cc97abcb9b7e6da',1,'TEST_F(AsyncTest, MultipleContexts):&#160;test_async.cpp'],['../test__async_8cpp.html#aa72387ea0d43c95447457f75793c1ff0',1,'TEST_F(AsyncTest, UniqueFileNames):&#160;test_async.cpp'],['../test__async_8cpp.html#adab8d773f9d675e3705ff2412ed3fea7',1,'TEST_F(AsyncTest, MultithreadedRace):&#160;test_async.cpp']]]
+  ['safe_5fqueue_2ehpp_0',['safe_queue.hpp',['../safe__queue_8hpp.html',1,'']]],
+  ['safequeue_1',['SafeQueue',['../classSafeQueue.html',1,'']]],
+  ['safequeue_3c_20bulk_3a_3ajob_20_3e_2',['SafeQueue&lt; bulk::Job &gt;',['../classSafeQueue.html',1,'']]],
+  ['setstartedat_3',['setStartedAt',['../classbulk_1_1Block.html#a3267524383ebc62f4daf6dd8dd764ff0',1,'bulk::Block']]],
+  ['setup_4',['SetUp',['../classAsyncTest.html#a59e7f7b04929a95793a7f08b71acf9c8',1,'AsyncTest']]],
+  ['sink_5',['Sink',['../classbulk_1_1OutputChannel_1_1Sink.html',1,'bulk::OutputChannel::Sink'],['../classbulk_1_1OutputChannel_1_1Sink.html#a405f138ce922877ca3236900af39a35b',1,'bulk::OutputChannel::Sink::Sink()']]],
+  ['size_6',['size',['../classbulk_1_1Block.html#acdfde5190617af527c7af519b7872ffa',1,'bulk::Block']]],
+  ['startedat_7',['startedAt',['../classbulk_1_1Block.html#a2cfbd7d421db6d7bc1ec07631ed5c51c',1,'bulk::Block']]],
+  ['stop_8',['stop',['../classSafeQueue.html#a0692131143bac0b68f91876d3258a3ca',1,'SafeQueue']]],
+  ['systemclock_9',['SystemClock',['../classbulk_1_1SystemClock.html',1,'bulk']]]
 ];

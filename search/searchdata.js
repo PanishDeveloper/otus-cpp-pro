@@ -1,10 +1,12 @@
 var indexSectionsWithContent =
 {
-  0: "abcdefgjmnoprst~",
-  1: "abcs",
+  0: "abcdefgjlmnoprstw~",
+  1: "abcjos",
   2: "b",
-  3: "abcmst",
-  4: "abcdefgjmnoprst~"
+  3: "abcmost",
+  4: "abcdefgjlmnoprstw~",
+  5: "bc",
+  6: "b"
 };
 
 var indexSectionNames =
@@ -13,7 +15,9 @@ var indexSectionNames =
   1: "classes",
   2: "namespaces",
   3: "files",
-  4: "functions"
+  4: "functions",
+  5: "variables",
+  6: "typedefs"
 };
 
 var indexSectionLabels =
@@ -22,6 +26,8 @@ var indexSectionLabels =
   1: "Classes",
   2: "Namespaces",
   3: "Files",
-  4: "Functions"
+  4: "Functions",
+  5: "Variables",
+  6: "Typedefs"
 };
 

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['now_0',['now',['../classbulk_1_1Clock.html#ae66c5a17c792c6ad33e1c42a6b16e27b',1,'bulk::Clock::now()'],['../classbulk_1_1SystemClock.html#aa2ef93ddb95ed9e73a22edbf8a420bdc',1,'bulk::SystemClock::now()']]]
+  ['main_0',['main',['../main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main.cpp']]]
 ];
