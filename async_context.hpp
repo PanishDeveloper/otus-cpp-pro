@@ -2,13 +2,10 @@
 
 #include "bulk_processor.hpp"
 #include "clock.hpp"
-#include "safe_queue.hpp"
-#include "block.hpp"
+#include "output_pipeline.hpp"
 
-#include <thread>
-#include <string>
-#include <memory>
 #include <mutex>
+#include <string>
 
 class AsyncContext
 {
@@ -20,22 +17,9 @@ public:
     void disconnect();
 
 private:
-    void log_worker();
-    void file_worker(int worker_id);
-
     bulk::SystemClock m_clock;
-
-    std::unique_ptr<bulk::BlockSink> m_log_sink;
-    std::unique_ptr<bulk::BlockSink> m_file_sink;
-
-    SafeQueue<bulk::Block> m_log_queue;
-    SafeQueue<bulk::Block> m_file_queue;
-
+    bulk::OutputChannel m_output;
     bulk::BulkProcessor m_processor;
-
-    std::thread m_log_thread;
-    std::thread m_file_thread1;
-    std::thread m_file_thread2;
 
     std::string m_buffer;
 

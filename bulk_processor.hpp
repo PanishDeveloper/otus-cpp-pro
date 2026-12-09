@@ -7,6 +7,7 @@
 #include <cstddef>
 #include <exception>
 #include <iostream>
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -56,18 +57,20 @@ namespace bulk
         {
             if (m_current.empty()) return;
 
+            const BlockPtr block = std::make_shared<const Block>(std::move(m_current));
+            m_current = Block{};
+
             for (auto* sink : m_sinks)
             {
                 try
                 {
-                    sink->onBlock(m_current);
+                    sink->onBlock(block);
                 } catch (const std::exception& e)
                 {
                     std::cerr << "sink failed: " << e.what() << "\n";
                     ++m_failures;
                 }
             }
-            m_current = Block{};
         }
 
         std::size_t m_staticSize;

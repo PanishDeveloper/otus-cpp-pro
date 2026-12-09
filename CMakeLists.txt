@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Threads REQUIRED)
 
-add_library(async SHARED async.cpp)
+add_library(async SHARED async.cpp output_pipeline.cpp)
 target_include_directories(async PUBLIC .)
 target_link_libraries(async PRIVATE Threads::Threads)
 
