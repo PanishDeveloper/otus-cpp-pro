@@ -4,6 +4,7 @@
 #include <fstream>
 #include <iostream>
 #include <string>
+#include <filesystem>
 
 namespace bulk
 {
@@ -16,9 +17,12 @@ namespace bulk
 
         void writeBlockFile(const Block& block, int worker_id)
         {
+            std::error_code ec;
+            std::filesystem::create_directories("logs", ec);
+
             const auto seq = g_fileSeq.fetch_add(1);
-            const std::string name = "bulk_" + std::to_string(block.startedAt()) + "_"
-                                             + std::to_string(worker_id) + "_" + std::to_string(seq) + ".log";
+            const std::string name = "logs/bulk_" + std::to_string(block.startedAt()) + "_"
+                                     + std::to_string(worker_id) + "_" + std::to_string(seq) + ".log";
 
             std::ofstream out(name);
             if (!out)

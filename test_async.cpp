@@ -7,22 +7,26 @@
 #include <algorithm>
 #include <thread>
 
+namespace {
+
 class AsyncTest : public ::testing::Test {
 protected:
     void SetUp() override { clearLogs(); }
     void TearDown() override { clearLogs(); }
 
-    void clearLogs() {
-        for (const auto& entry : std::filesystem::directory_iterator(".")) {
+    static void clearLogs() {
+        if (!std::filesystem::exists("logs")) return;
+        for (const auto& entry : std::filesystem::directory_iterator("logs")) {
             if (entry.path().extension() == ".log") {
                 std::filesystem::remove(entry.path());
             }
         }
     }
 
-    std::vector<std::string> getLogContents() {
+    static std::vector<std::string> getLogContents() {
         std::vector<std::string> contents;
-        for (const auto& entry : std::filesystem::directory_iterator(".")) {
+        if (!std::filesystem::exists("logs")) return contents;
+        for (const auto& entry : std::filesystem::directory_iterator("logs")) {
             if (entry.path().extension() == ".log") {
                 std::ifstream in(entry.path());
                 std::string line;
@@ -33,15 +37,18 @@ protected:
         }
         return contents;
     }
-    
-    size_t countLogFiles() {
+
+    static size_t countLogFiles() {
         size_t count = 0;
-        for (const auto& entry : std::filesystem::directory_iterator(".")) {
+        if (!std::filesystem::exists("logs")) return count;
+        for (const auto& entry : std::filesystem::directory_iterator("logs")) {
             if (entry.path().extension() == ".log") ++count;
         }
         return count;
     }
 };
+
+} // namespace
 
 TEST_F(AsyncTest, StaticBlock) {
     void* ctx = connect(2);
@@ -106,9 +113,10 @@ TEST_F(AsyncTest, UniqueFileNames) {
 }
 
 TEST_F(AsyncTest, MultithreadedRace) {
-    const int num_threads = 8;
-    const int blocks_per_thread = 20;
+    constexpr int num_threads = 8;
+    constexpr int blocks_per_thread = 20;
     std::vector<std::thread> threads;
+    threads.reserve(num_threads);
 
     for (int t = 0; t < num_threads; ++t) {
         threads.emplace_back([t]() {
