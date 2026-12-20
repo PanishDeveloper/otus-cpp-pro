@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Threads REQUIRED)
-find_package(Boost REQUIRED CONFIG COMPONENTS program_options system)
+find_package(Boost REQUIRED CONFIG COMPONENTS program_options)
 
 add_library(async SHARED async.cpp output_pipeline.cpp)
 target_include_directories(async PUBLIC .)
@@ -21,7 +21,7 @@ add_executable(bulk_server
         session.cpp
         network_router.cpp
 )
-target_link_libraries(bulk_server PRIVATE async Threads::Threads Boost::program_options Boost::system)
+target_link_libraries(bulk_server PRIVATE async Threads::Threads Boost::program_options)
 
 option(WITH_GTEST "Build with Google Test" ON)
 if(WITH_GTEST)
