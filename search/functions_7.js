@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['joincommands_0',['joinCommands',['../namespacebulk.html#ab98a6e85bd43c31640a0f2333c55373f',1,'bulk']]]
+  ['logsink_0',['logSink',['../classbulk_1_1OutputChannel.html#a653163f0eb6e2868b30dfbaec3339c2e',1,'bulk::OutputChannel']]]
 ];

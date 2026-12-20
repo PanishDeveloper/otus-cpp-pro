@@ -10,11 +10,13 @@ var hierarchy =
       [ "bulk::SystemClock", "classbulk_1_1SystemClock.html", null ]
     ] ],
     [ "bulk::Completion", "classbulk_1_1Completion.html", null ],
+    [ "std::enable_shared_from_this", null, [
+      [ "bulk::Session", "classbulk_1_1Session.html", null ]
+    ] ],
     [ "bulk::Job", "structbulk_1_1Job.html", null ],
+    [ "bulk::NetworkRouter", "classbulk_1_1NetworkRouter.html", null ],
     [ "bulk::OutputChannel", "classbulk_1_1OutputChannel.html", null ],
     [ "bulk::OutputPipeline", "classbulk_1_1OutputPipeline.html", null ],
     [ "SafeQueue&lt; T &gt;", "classSafeQueue.html", null ],
-    [ "testing::Test", null, [
-      [ "AsyncTest", "classAsyncTest.html", null ]
-    ] ]
+    [ "bulk::Server", "classbulk_1_1Server.html", null ]
 ];
