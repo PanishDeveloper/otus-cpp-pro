@@ -19,6 +19,9 @@ public:
 private:
     bulk::SystemClock m_clock;
     bulk::OutputChannel m_output;
+
+    // Зависит от m_clock и m_output.
+    // Должен уничтожаться раньше них.
     bulk::BulkProcessor m_processor;
 
     std::string m_buffer;

@@ -35,23 +35,31 @@ void AsyncContext::receive(const char* data, size_t size)
 
 void AsyncContext::disconnect()
 {
-    std::lock_guard<std::mutex> lock(m_receive_mutex);
-    if (m_disconnected) return;
-    m_disconnected = true;
-
-    if (!m_buffer.empty())
     {
-        m_processor.addLine(m_buffer);
-        m_buffer.clear();
+        std::lock_guard<std::mutex> lock(m_receive_mutex);
+        if (m_disconnected) return;
+        m_disconnected = true;
+
+        if (!m_buffer.empty())
+        {
+            m_processor.addLine(m_buffer);
+            m_buffer.clear();
+        }
+        m_processor.finish();
     }
-    m_processor.finish();
 
     m_output.waitDone();
 }
 
 AsyncContext::~AsyncContext()
 {
-    disconnect();
+    try
+    {
+        disconnect();
+    }
+    catch (...)
+    {
+    }
 }
 
 extern "C" {

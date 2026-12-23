@@ -12,7 +12,6 @@ namespace bulk
     {
     public:
         Session(boost::asio::ip::tcp::socket socket, NetworkRouter& router, int session_id);
-
         void start();
 
     private:
@@ -22,6 +21,6 @@ namespace bulk
         boost::asio::ip::tcp::socket m_socket;
         NetworkRouter& m_router;
         int m_sessionId;
-        boost::asio::streambuf m_buffer;
+        boost::asio::streambuf m_buffer{1024 * 1024};
     };
 }
